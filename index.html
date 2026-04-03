@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>문경·충주 당일 명품 미식 투어 일정표</title>
+    
+    <!-- 카카오톡/SNS 공유용 썸네일 및 정보 (Open Graph) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="[VIP] 태백 출발! 문경·충주 당일 명품 힐링 투어">
+    <meta property="og:description" content="2026.05.30(토) 출발. 문경새재 오픈세트장과 충주 활옥동굴, 그리고 지역 특식 투어 일정표입니다.">
+    <!-- 요청하신 지정 썸네일 랜덤 반영 1 -->
+    <meta property="og:image" content="https://blogger.googleusercontent.com/img/a/AVvXsEhGuZrAyWumLFwHek7ioWf8ymhR1D09oemR6FvZDjx2cS-v-cTj9zwxW8Ip4I9AX5c9Da7bqYe3j-wI5H0b8Ioci2LrMDFg3Mgingu0KcsclfIUTE2D1Vt5JyCsLw6XfZ3nV7xYXfnCJPEA4PUGf97gvaByWQgMPE7jKbDAVV2HgkID94oOxxGHNwajh5U">
+
+    <!-- Google Analytics (GA4) 탑재 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JLH9GD9SVR"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      // 투어메이커 기본 GA4 측정 ID 반영 완료
+      gtag('config', 'G-JLH9GD9SVR');
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #f3f4f6;
+            color: #111827;
+        }
+        /* A4 사이즈 및 화면 최적화 */
+        .a4-page {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 20px auto;
+            background: white;
+            padding: 15mm;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+        
+        @media print {
+            body { background-color: white; }
+            .a4-page {
+                margin: 0;
+                padding: 0; 
+                box-shadow: none;
+                width: 100%;
+                height: auto; 
+                display: flex;
+                flex-direction: column;
+                page-break-after: avoid;
+                page-break-before: avoid;
+            }
+            .no-print { display: none !important; }
+            
+            /* 인쇄 시 배경색 강제 적용 */
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+                box-sizing: border-box !important;
+            }
+            @page {
+                size: A4 portrait;
+                margin: 10mm; 
+            }
+            
+            /* 1장 꽉 차면서 내용이 다 나오는 최적의 폰트/여백 조율 */
+            .text-4xl { font-size: 1.8rem !important; line-height: 1.2 !important; }
+            .text-2xl { font-size: 1.25rem !important; }
+            .text-xl { font-size: 1.1rem !important; }
+            .text-lg { font-size: 0.95rem !important; line-height: 1.4 !important; } 
+            .text-base { font-size: 0.9rem !important; }
+            
+            .highlight-text { font-size: 1.05rem !important; }
+            .meal-text { font-size: 1rem !important; }
+            
+            .mb-3 { margin-bottom: 0.4rem !important; }
+            .p-3 { padding: 0.6rem 0.8rem !important; }
+            .py-2 { padding-top: 0.3rem !important; padding-bottom: 0.3rem !important; }
+            .py-3 { padding-top: 0.4rem !important; padding-bottom: 0.4rem !important; }
+            
+            table { 
+                flex-grow: 1 !important; 
+                margin-top: 5px !important; 
+                margin-bottom: 5px !important; 
+            }
+            th { padding: 6px 8px !important; font-size: 1.1rem !important; }
+            td { padding: 8px 8px !important; font-size: 0.95rem !important; }
+        }
+        
+        /* 어르신들을 위한 텍스트 강조 */
+        .highlight-text { font-size: 1.15rem; font-weight: 700; color: #1e3a8a; }
+        .meal-text { font-size: 1.1rem; font-weight: 700; color: #b91c1c; }
+        
+        table { border-collapse: collapse; width: 100%; display: table; }
+        th, td { border: 2px solid #d1d5db; padding: 12px 8px; }
+        th { background-color: #f3f4f6; font-size: 1.25rem; font-weight: 700; text-align: center; }
+
+        /* 푸터 전용 스타일 */
+        .tourmaker-footer {
+            background-color: #f8f9fa;
+            color: #6c757d;
+            font-size: 12px;
+            text-align: center;
+            padding: 12px;
+            border-radius: 0 0 8px 8px;
+            border-top: 2px solid #e5e7eb;
+        }
+        .tourmaker-footer a {
+            text-decoration: underline;
+            color: #6c757d;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 화면에만 보이는 인쇄하기 버튼 -->
+<div class="no-print max-w-4xl mx-auto pt-6 px-4 flex justify-end">
+    <button onclick="window.print()" class="bg-blue-800 hover:bg-blue-900 text-white font-bold py-3 px-6 rounded-lg shadow-md text-lg flex items-center transition-colors">
+        <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
+        일정표 인쇄하기
+    </button>
+</div>
+
+<!-- A4 페이지 레이아웃 -->
+<div class="a4-page flex flex-col">
+    
+    <!-- 1. 우측상단 제출일 -->
+    <div class="flex justify-end items-start mb-1 shrink-0">
+        <div class="text-right text-lg font-bold text-gray-800">
+            <p>제출일 : 2026. 04. 03</p>
+            <p class="text-2xl mt-1 text-blue-900">VIP 고객님 귀하</p>
+        </div>
+    </div>
+
+    <!-- 2. 메인 타이틀 -->
+    <h1 class="text-4xl font-black text-center mb-3 tracking-wide text-gray-900 shrink-0">[VIP] 문경·충주 명품 당일 투어 일정표</h1>
+
+    <!-- 3. 핵심 요약 박스 -->
+    <div class="bg-blue-50 border-2 border-blue-200 rounded-lg p-3 mb-3 shrink-0">
+        <div class="grid grid-cols-2 gap-2 text-xl">
+            <div class="flex items-center"><span class="font-bold w-24 text-gray-700">여행일자 :</span> <span class="font-bold text-blue-800">2026.05.30 (토)</span></div>
+            <div class="flex items-center"><span class="font-bold w-24 text-gray-700">여 행 지 :</span> <span class="font-bold text-gray-900">문경, 충주 일원</span></div>
+            <div class="flex items-center"><span class="font-bold w-24 text-gray-700">참여인원 :</span> <span class="font-bold text-gray-900">25명 기준</span></div>
+            <div class="flex items-center"><span class="font-bold w-24 text-gray-700">미식포인트:</span> <span class="font-black text-red-600 text-2xl">당일 3식 제공</span></div>
+        </div>
+    </div>
+
+    <!-- 4. 세부 일정표 -->
+    <table class="flex-grow w-full border-collapse mb-3">
+        <thead>
+            <tr>
+                <th class="w-24">구분</th>
+                <th class="w-32">지역/시간</th>
+                <th>상세 일정 안내</th>
+                <th class="w-36">식사</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- 오전 일정 -->
+            <tr class="bg-white">
+                <td class="text-center font-black text-2xl text-blue-800">오전<br><span class="text-lg font-bold text-gray-600">07:00~</span></td>
+                <td class="text-center font-bold text-lg leading-relaxed">
+                    07:00<br>태백 출발<br>↓<br>영월<br>↓<br>문경
+                </td>
+                <td class="text-lg leading-relaxed">
+                    • <span class="font-bold text-blue-800">07:00 태백 지정장소 집결 및 출발</span><br>
+                    • 영월랜드 도착 후 따뜻한 아침 식사<br>
+                    • 문경으로 이동<br>
+                    • 과거로의 시간 여행, <span class="highlight-text">문경새재 오픈세트장</span> 관람
+                </td>
+                <td class="text-center leading-loose">
+                    <span class="font-bold text-gray-600">조식:</span><br>
+                    <span class="meal-text">영월랜드<br>된장찌개</span>
+                </td>
+            </tr>
+            
+            <!-- 오후 일정 -->
+            <tr class="bg-gray-50">
+                <td class="text-center font-black text-2xl text-blue-800">오후<br><span class="text-lg font-bold text-gray-600">12:00~</span></td>
+                <td class="text-center font-bold text-lg leading-relaxed">
+                    문경<br>↓<br>충주
+                </td>
+                <td class="text-lg leading-relaxed">
+                    • 문경 특산물로 즐기는 든든한 점심 식사<br>
+                    • 충주로 이동<br>
+                    • 신비로운 지하 세계 탐험, <span class="highlight-text">충주 활옥동굴</span> 관람<br>
+                    <span class="inline-block mt-2 bg-blue-100 px-3 py-1 rounded text-base font-bold text-blue-800">💡 더위를 식혀주는 힐링 동굴 투어</span>
+                </td>
+                <td class="text-center leading-loose">
+                    <span class="font-bold text-gray-600">중식:</span><br>
+                    <span class="meal-text text-[0.95rem] leading-tight inline-block align-middle">문경약돌삼겹살<br><span class="text-gray-800 text-sm">또는</span><br>민물매운탕</span>
+                </td>
+            </tr>
+
+            <!-- 저녁 일정 -->
+            <tr class="bg-white">
+                <td class="text-center font-black text-2xl text-blue-800">저녁<br><span class="text-lg font-bold text-gray-600">17:00~</span></td>
+                <td class="text-center font-bold text-lg leading-relaxed">
+                    충주<br>↓<br>태백 도착
+                </td>
+                <td class="text-lg leading-relaxed">
+                    • 정갈한 저녁 식사로 여행의 피로 회복<br>
+                    • 태백으로 출발<br>
+                    • 태백 지정장소 도착 후 해산<br>
+                    <span class="inline-block mt-2 bg-gray-200 px-3 py-1 rounded text-base font-bold text-gray-700">🚌 안전하게 모시겠습니다. 감사합니다.</span>
+                </td>
+                <td class="text-center leading-loose">
+                    <span class="font-bold text-gray-600">석식:</span><br>
+                    <span class="meal-text text-[0.95rem] leading-tight inline-block align-middle">한정식<br><span class="text-gray-800 text-sm">또는</span><br>장어구이</span>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- 5. 참고 및 포함/불포함 사항 -->
+    <div class="border-2 border-gray-300 p-3 rounded-lg bg-white mb-3 shrink-0">
+        <h3 class="font-black text-xl mb-2 text-gray-800 flex items-center">
+            <svg class="w-6 h-6 mr-2 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+            여행 안내 및 참고사항
+        </h3>
+        <ul class="text-lg text-gray-800 space-y-1 font-medium">
+            <li><span class="font-bold text-blue-700">■ 포함내역 :</span> 왕복 전용차량비, 당일 3식 식대, 관광지 입장료, 기사/가이드 경비 일체</li>
+            <li><span class="font-bold text-red-600">■ 불포함내역 :</span> 개인 경비 및 주류대</li>
+            <li><span class="font-bold text-gray-700">■ 유의사항 :</span> 본 일정은 현지 기상 및 도로 사정에 의해 다소 변경될 수 있습니다.</li>
+        </ul>
+    </div>
+
+    <!-- 6. 하단 연락처 (담당자 2명 배치) -->
+    <div class="text-center mb-3 shrink-0">
+        <p class="text-lg font-bold text-gray-600 mb-2">행사 기획부터 현장 운영까지 투어메이커가 책임지겠습니다.</p>
+        <div class="flex flex-col sm:flex-row justify-center gap-3">
+            <a href="tel:010-3841-1634" title="클릭하여 전화 걸기" class="inline-flex items-center justify-center bg-blue-900 hover:bg-blue-800 text-white px-5 py-2 rounded-full text-xl font-black shadow-md transition-colors cursor-pointer">
+                <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                담당자: 정두영 이사 010-3841-1634
+            </a>
+            <a href="tel:010-9443-7881" title="클릭하여 전화 걸기" class="inline-flex items-center justify-center bg-gray-700 hover:bg-gray-800 text-white px-5 py-2 rounded-full text-xl font-black shadow-md transition-colors cursor-pointer">
+                <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                해외담당: 이재명 대표 010-9443-7881
+            </a>
+        </div>
+    </div>
+
+    <!-- 7. 투어메이커 공통 푸터 (지정 양식 적용) -->
+    <div class="tourmaker-footer shrink-0">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHfgIX70O5k6Anuo0UgALIdaG9jSga9auHu3uyz0uEirylGPAJnjN_qQbvEGMUvPqUQf_g9FMNUHRxlDcUBf4vZ3Mpy4TnA9WxbmzWYK11gt2zuy_Irl4wctNFjcjLyPo0GPXV792o_J7L9guRMuDfeC1gy7USwywjYbECZgzcsHybuGRRAXAnO1eNmP8/s320/logo.png" alt="Tourmaker Logo" class="h-8 mx-auto mb-2 opacity-90 object-contain">
+        [System Powered by TOURMAKER] 본 스마트 가이드북은 <strong>투어메이커</strong>의 기획과 <a href="http://tourmaker.kr" target="_blank">투어메이커</a>의 트래블 테크 기술 제휴로 제작되었습니다.
+    </div>
+</div>
+
+<script>
+    window.onload = function() {
+        console.log("Ready for print. Press Ctrl+P or Cmd+P.");
+    };
+</script>
+</body>
+</html>
